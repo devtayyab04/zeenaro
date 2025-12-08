@@ -37,12 +37,16 @@ const Hero = () => {
       <section className="relative h-[92vh] w-full overflow-hidden">
         {/* YouTube Background Video */}
         <div className="absolute inset-0 w-full h-full overflow-hidden">
-          <iframe
-            className="absolute top-1/2 left-1/2 w-[200%] h-[200%] -translate-x-1/2 -translate-y-1/2"
-            src="https://www.youtube.com/embed/75nNqaNOYrs?autoplay=1&mute=1&controls=0&showinfo=0&loop=1&playlist=75nNqaNOYrs&modestbranding=1"
-            allow="autoplay; encrypted-media"
-            allowFullScreen
-          ></iframe>
+          <video
+            className="absolute top-1/2 left-1/2 w-[200%] h-[200%] -translate-x-1/2 -translate-y-1/2 object-cover"
+            autoPlay
+            muted
+            loop
+            playsInline
+          >
+            <source src="/bg-video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
         </div>
 
         {/* Dark cinematic overlay */}
